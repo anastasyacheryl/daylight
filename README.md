@@ -55,6 +55,17 @@ src/
   styles.css            all styles, using the design's exact values
 ```
 
+## Install on a phone
+
+Daylight is an installable web app (PWA). Open the deployed link, then:
+
+- **Android (Chrome):** menu ⋮ → **Install app** / **Add to Home screen**
+- **iPhone (Safari):** Share → **Add to Home Screen**
+
+It then opens full screen with its own icon, and keeps working offline after the first visit.
+The PWA files are `public/manifest.webmanifest`, `public/sw.js` and `public/icons/`.
+After changing `sw.js`, bump its `CACHE` name so phones pick up the new version.
+
 ## Notes
 
 - Data is saved in this browser (`localStorage`, key `daylight.v1`) and checked when it
